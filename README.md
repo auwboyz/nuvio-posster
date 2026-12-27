@@ -1,17 +1,25 @@
 # Pósters de terror para Nuvio
 
-26 portadas verticales (1000 × 1500) para las carpetas de colecciones de Nuvio. Ilustraciones originales.
+34 portadas verticales (1000 × 1500) y los archivos para armar un tablero de terror en Nuvio con AIOMetadata. Ilustraciones originales; no están afiliadas a los servicios ni festivales que nombran.
 
 ![Vista previa](vista-previa.jpg)
 
-## Cómo usarlas
+## Instalar todo
 
-1. En Nuvio, abre **Collections**, edita la colección y entra a la carpeta.
-2. Pega el enlace en **Cover Image URL**.
-3. Elige la forma vertical (Portrait) y oculta el título de la carpeta, porque el póster ya lo trae.
+Antes de empezar, exporta tu configuración de AIOMetadata y tus colecciones de Nuvio, como respaldo.
 
-Los enlaces solo abren si el repositorio es público.
+1. **AIOMetadata:** en **Catalogs**, toca **Import Setup** y usa este archivo. Elige agregar (merge), no reemplazar, y guarda.
 
+   `https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/1-aiometadata-catalogos.json`
+
+2. **Nuvio:** actualiza o reinstala el addon AIOMetadata para que cargue los catálogos nuevos.
+3. **Nuvio:** en **Collections → Import**, usa este otro archivo.
+
+   `https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/2-nuvio-carpetas.json`
+
+Las carpetas buscan el addon con el identificador `aio-metadata`. Streaming usa la disponibilidad de Estados Unidos.
+
+La fila de festivales tiene pósters pero no carpetas: TMDB no permite filtrar por festival, así que necesita listas aparte.
 
 ## Novedades
 
@@ -19,6 +27,19 @@ Los enlaces solo abren si el repositorio es público.
 | --- | --- |
 | Películas | `https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/novedades/peliculas.jpg` |
 | Series | `https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/novedades/series.jpg` |
+
+## Streaming
+
+| Póster | Enlace |
+| --- | --- |
+| SHUDDER | `https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/shudder.jpg` |
+| NETFLIX | `https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/netflix.jpg` |
+| PRIME VIDEO | `https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/prime-video.jpg` |
+| HBO MAX | `https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/hbo-max.jpg` |
+| HULU | `https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/hulu.jpg` |
+| PEACOCK | `https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/peacock.jpg` |
+| PARAMOUNT+ | `https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/paramount.jpg` |
+| APPLE TV | `https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/apple-tv.jpg` |
 
 ## Géneros
 
@@ -66,4 +87,5 @@ Los enlaces solo abren si el repositorio es público.
 ```
 python3 fuente/build.py salida          # todos
 python3 fuente/build.py salida vampiros # uno
+python3 fuente/catalogos.py .           # los dos archivos JSON
 ```

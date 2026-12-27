@@ -1,0 +1,3604 @@
+{
+ "version": 1,
+ "exportedAt": "2026-12-27T20:45:00.000Z",
+ "catalogs": [
+  {
+   "id": "tmdb.discover.movie.terror_nuevas_p",
+   "type": "movie",
+   "name": "Terror nuevo: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:last_365_days:to",
+      "primary_release_date.gte": "__tmdb_date__:last_365_days:from",
+      "with_genres": "27",
+      "vote_count.gte": 5
+     },
+     "formState": {
+      "catalogName": "Terror nuevo: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "last_365_days",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "voteCountMin": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_nuevas_s",
+   "type": "series",
+   "name": "Terror nuevo: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:last_730_days:to",
+      "first_air_date.gte": "__tmdb_date__:last_730_days:from",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087"
+     },
+     "formState": {
+      "catalogName": "Terror nuevo: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "last_730_days",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_shudder_p",
+   "type": "movie",
+   "name": "Shudder: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "watch_region": "US",
+      "with_watch_providers": "99|204|2049",
+      "with_watch_monetization_types": "flatrate|free|ads",
+      "vote_count.gte": 3
+     },
+     "formState": {
+      "catalogName": "Shudder: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 99,
+        "label": "Shudder"
+       },
+       {
+        "id": 204,
+        "label": "Shudder"
+       },
+       {
+        "id": 2049,
+        "label": "Shudder"
+       }
+      ],
+      "providerJoinMode": "or",
+      "voteCountMin": 3
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_shudder_s",
+   "type": "series",
+   "name": "Shudder: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087",
+      "watch_region": "US",
+      "with_watch_providers": "99|204|2049",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Shudder: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 99,
+        "label": "Shudder"
+       },
+       {
+        "id": 204,
+        "label": "Shudder"
+       },
+       {
+        "id": 2049,
+        "label": "Shudder"
+       }
+      ],
+      "providerJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_netflix_p",
+   "type": "movie",
+   "name": "Netflix: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "watch_region": "US",
+      "with_watch_providers": "8|1796",
+      "with_watch_monetization_types": "flatrate|free|ads",
+      "vote_count.gte": 3
+     },
+     "formState": {
+      "catalogName": "Netflix: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 8,
+        "label": "Netflix"
+       },
+       {
+        "id": 1796,
+        "label": "Netflix"
+       }
+      ],
+      "providerJoinMode": "or",
+      "voteCountMin": 3
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_netflix_s",
+   "type": "series",
+   "name": "Netflix: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087",
+      "watch_region": "US",
+      "with_watch_providers": "8|1796",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Netflix: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 8,
+        "label": "Netflix"
+       },
+       {
+        "id": 1796,
+        "label": "Netflix"
+       }
+      ],
+      "providerJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_prime_video_p",
+   "type": "movie",
+   "name": "Prime Video: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "watch_region": "US",
+      "with_watch_providers": "9|613|2100",
+      "with_watch_monetization_types": "flatrate|free|ads",
+      "vote_count.gte": 3
+     },
+     "formState": {
+      "catalogName": "Prime Video: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 9,
+        "label": "Prime Video"
+       },
+       {
+        "id": 613,
+        "label": "Prime Video"
+       },
+       {
+        "id": 2100,
+        "label": "Prime Video"
+       }
+      ],
+      "providerJoinMode": "or",
+      "voteCountMin": 3
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_prime_video_s",
+   "type": "series",
+   "name": "Prime Video: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087",
+      "watch_region": "US",
+      "with_watch_providers": "9|613|2100",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Prime Video: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 9,
+        "label": "Prime Video"
+       },
+       {
+        "id": 613,
+        "label": "Prime Video"
+       },
+       {
+        "id": 2100,
+        "label": "Prime Video"
+       }
+      ],
+      "providerJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_hbo_max_p",
+   "type": "movie",
+   "name": "HBO Max: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "watch_region": "US",
+      "with_watch_providers": "1899|1825",
+      "with_watch_monetization_types": "flatrate|free|ads",
+      "vote_count.gte": 3
+     },
+     "formState": {
+      "catalogName": "HBO Max: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 1899,
+        "label": "HBO Max"
+       },
+       {
+        "id": 1825,
+        "label": "HBO Max"
+       }
+      ],
+      "providerJoinMode": "or",
+      "voteCountMin": 3
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_hbo_max_s",
+   "type": "series",
+   "name": "HBO Max: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087",
+      "watch_region": "US",
+      "with_watch_providers": "1899|1825",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "HBO Max: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 1899,
+        "label": "HBO Max"
+       },
+       {
+        "id": 1825,
+        "label": "HBO Max"
+       }
+      ],
+      "providerJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_hulu_p",
+   "type": "movie",
+   "name": "Hulu: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "watch_region": "US",
+      "with_watch_providers": "15",
+      "with_watch_monetization_types": "flatrate|free|ads",
+      "vote_count.gte": 3
+     },
+     "formState": {
+      "catalogName": "Hulu: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 15,
+        "label": "Hulu"
+       }
+      ],
+      "providerJoinMode": "or",
+      "voteCountMin": 3
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_hulu_s",
+   "type": "series",
+   "name": "Hulu: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087",
+      "watch_region": "US",
+      "with_watch_providers": "15",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Hulu: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 15,
+        "label": "Hulu"
+       }
+      ],
+      "providerJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_peacock_p",
+   "type": "movie",
+   "name": "Peacock: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "watch_region": "US",
+      "with_watch_providers": "386|387",
+      "with_watch_monetization_types": "flatrate|free|ads",
+      "vote_count.gte": 3
+     },
+     "formState": {
+      "catalogName": "Peacock: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 386,
+        "label": "Peacock"
+       },
+       {
+        "id": 387,
+        "label": "Peacock"
+       }
+      ],
+      "providerJoinMode": "or",
+      "voteCountMin": 3
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_peacock_s",
+   "type": "series",
+   "name": "Peacock: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087",
+      "watch_region": "US",
+      "with_watch_providers": "386|387",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Peacock: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 386,
+        "label": "Peacock"
+       },
+       {
+        "id": 387,
+        "label": "Peacock"
+       }
+      ],
+      "providerJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_paramount_p",
+   "type": "movie",
+   "name": "Paramount+: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "watch_region": "US",
+      "with_watch_providers": "2303|2616|582|633|1853",
+      "with_watch_monetization_types": "flatrate|free|ads",
+      "vote_count.gte": 3
+     },
+     "formState": {
+      "catalogName": "Paramount+: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 2303,
+        "label": "Paramount+"
+       },
+       {
+        "id": 2616,
+        "label": "Paramount+"
+       },
+       {
+        "id": 582,
+        "label": "Paramount+"
+       },
+       {
+        "id": 633,
+        "label": "Paramount+"
+       },
+       {
+        "id": 1853,
+        "label": "Paramount+"
+       }
+      ],
+      "providerJoinMode": "or",
+      "voteCountMin": 3
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_paramount_s",
+   "type": "series",
+   "name": "Paramount+: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087",
+      "watch_region": "US",
+      "with_watch_providers": "2303|2616|582|633|1853",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Paramount+: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 2303,
+        "label": "Paramount+"
+       },
+       {
+        "id": 2616,
+        "label": "Paramount+"
+       },
+       {
+        "id": 582,
+        "label": "Paramount+"
+       },
+       {
+        "id": 633,
+        "label": "Paramount+"
+       },
+       {
+        "id": 1853,
+        "label": "Paramount+"
+       }
+      ],
+      "providerJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_apple_tv_p",
+   "type": "movie",
+   "name": "Apple TV: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "watch_region": "US",
+      "with_watch_providers": "350|2243",
+      "with_watch_monetization_types": "flatrate|free|ads",
+      "vote_count.gte": 3
+     },
+     "formState": {
+      "catalogName": "Apple TV: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 350,
+        "label": "Apple TV"
+       },
+       {
+        "id": 2243,
+        "label": "Apple TV"
+       }
+      ],
+      "providerJoinMode": "or",
+      "voteCountMin": 3
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_apple_tv_s",
+   "type": "series",
+   "name": "Apple TV: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087",
+      "watch_region": "US",
+      "with_watch_providers": "350|2243",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Apple TV: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "watchRegion": "US",
+      "watchProviders": [
+       {
+        "id": 350,
+        "label": "Apple TV"
+       },
+       {
+        "id": 2243,
+        "label": "Apple TV"
+       }
+      ],
+      "providerJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_slasher_p",
+   "type": "movie",
+   "name": "Slasher: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_keywords": "12339|233450",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Slasher: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 12339,
+        "label": "slasher"
+       },
+       {
+        "id": 233450,
+        "label": "proto-slasher"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "voteCountMin": 10
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_slasher_s",
+   "type": "series",
+   "name": "Slasher: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_genres": "10765|9648|18",
+      "with_keywords": "12339"
+     },
+     "formState": {
+      "catalogName": "Slasher: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "includeGenres": [
+       {
+        "id": 10765,
+        "label": "Sci-Fi & Fantasy"
+       },
+       {
+        "id": 9648,
+        "label": "Mystery"
+       },
+       {
+        "id": 18,
+        "label": "Drama"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 12339,
+        "label": "slasher"
+       }
+      ],
+      "keywordJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_sobrenatural_p",
+   "type": "movie",
+   "name": "Sobrenatural: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_keywords": "6152|256183|185408|9853",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Sobrenatural: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 6152,
+        "label": "supernatural"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 185408,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 9853,
+        "label": "paranormal"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "voteCountMin": 10
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_sobrenatural_s",
+   "type": "series",
+   "name": "Sobrenatural: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_genres": "10765|9648|18",
+      "with_keywords": "256183|185408"
+     },
+     "formState": {
+      "catalogName": "Sobrenatural: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "includeGenres": [
+       {
+        "id": 10765,
+        "label": "Sci-Fi & Fantasy"
+       },
+       {
+        "id": 9648,
+        "label": "Mystery"
+       },
+       {
+        "id": 18,
+        "label": "Drama"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 185408,
+        "label": "supernatural horror"
+       }
+      ],
+      "keywordJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_zombis_p",
+   "type": "movie",
+   "name": "Zombis: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_keywords": "12377|186565|10327",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Zombis: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 12377,
+        "label": "zombie"
+       },
+       {
+        "id": 186565,
+        "label": "zombie apocalypse"
+       },
+       {
+        "id": 10327,
+        "label": "undead"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "voteCountMin": 10
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_zombis_s",
+   "type": "series",
+   "name": "Zombis: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_genres": "10765|9648|18",
+      "with_keywords": "12377|186565"
+     },
+     "formState": {
+      "catalogName": "Zombis: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "includeGenres": [
+       {
+        "id": 10765,
+        "label": "Sci-Fi & Fantasy"
+       },
+       {
+        "id": 9648,
+        "label": "Mystery"
+       },
+       {
+        "id": 18,
+        "label": "Drama"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 12377,
+        "label": "zombie"
+       },
+       {
+        "id": 186565,
+        "label": "zombie apocalypse"
+       }
+      ],
+      "keywordJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_vampiros_p",
+   "type": "movie",
+   "name": "Vampiros: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_keywords": "3133|9259|174878|166720",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Vampiros: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 3133,
+        "label": "vampire"
+       },
+       {
+        "id": 9259,
+        "label": "vampire hunter"
+       },
+       {
+        "id": 174878,
+        "label": "female vampire"
+       },
+       {
+        "id": 166720,
+        "label": "vampire slayer"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "voteCountMin": 10
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_vampiros_s",
+   "type": "series",
+   "name": "Vampiros: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_genres": "10765|9648|18",
+      "with_keywords": "3133|9259|174878|166720"
+     },
+     "formState": {
+      "catalogName": "Vampiros: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "includeGenres": [
+       {
+        "id": 10765,
+        "label": "Sci-Fi & Fantasy"
+       },
+       {
+        "id": 9648,
+        "label": "Mystery"
+       },
+       {
+        "id": 18,
+        "label": "Drama"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 3133,
+        "label": "vampire"
+       },
+       {
+        "id": 9259,
+        "label": "vampire hunter"
+       },
+       {
+        "id": 174878,
+        "label": "female vampire"
+       },
+       {
+        "id": 166720,
+        "label": "vampire slayer"
+       }
+      ],
+      "keywordJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_casas_embrujadas_p",
+   "type": "movie",
+   "name": "Casas embrujadas: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_keywords": "3358|10224|162846|230191|3350",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Casas embrujadas: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 3358,
+        "label": "haunted house"
+       },
+       {
+        "id": 10224,
+        "label": "haunting"
+       },
+       {
+        "id": 162846,
+        "label": "ghost"
+       },
+       {
+        "id": 230191,
+        "label": "haunted"
+       },
+       {
+        "id": 3350,
+        "label": "poltergeist"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "voteCountMin": 10
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_casas_embrujadas_s",
+   "type": "series",
+   "name": "Casas embrujadas: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_genres": "10765|9648|18",
+      "with_keywords": "3358|10224|230191|3350"
+     },
+     "formState": {
+      "catalogName": "Casas embrujadas: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "includeGenres": [
+       {
+        "id": 10765,
+        "label": "Sci-Fi & Fantasy"
+       },
+       {
+        "id": 9648,
+        "label": "Mystery"
+       },
+       {
+        "id": 18,
+        "label": "Drama"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 3358,
+        "label": "haunted house"
+       },
+       {
+        "id": 10224,
+        "label": "haunting"
+       },
+       {
+        "id": 230191,
+        "label": "haunted"
+       },
+       {
+        "id": 3350,
+        "label": "poltergeist"
+       }
+      ],
+      "keywordJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_posesion_p",
+   "type": "movie",
+   "name": "Posesión: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_keywords": "161261|2626|9712|159940|10114",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Posesión: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 161261,
+        "label": "demonic possession"
+       },
+       {
+        "id": 2626,
+        "label": "exorcism"
+       },
+       {
+        "id": 9712,
+        "label": "possession"
+       },
+       {
+        "id": 159940,
+        "label": "exorcist"
+       },
+       {
+        "id": 10114,
+        "label": "evil spirit"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "voteCountMin": 10
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_posesion_s",
+   "type": "series",
+   "name": "Posesión: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_genres": "10765|9648|18",
+      "with_keywords": "161261|2626|159940"
+     },
+     "formState": {
+      "catalogName": "Posesión: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "includeGenres": [
+       {
+        "id": 10765,
+        "label": "Sci-Fi & Fantasy"
+       },
+       {
+        "id": 9648,
+        "label": "Mystery"
+       },
+       {
+        "id": 18,
+        "label": "Drama"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 161261,
+        "label": "demonic possession"
+       },
+       {
+        "id": 2626,
+        "label": "exorcism"
+       },
+       {
+        "id": 159940,
+        "label": "exorcist"
+       }
+      ],
+      "keywordJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_brujas_p",
+   "type": "movie",
+   "name": "Brujas: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_keywords": "616|40931|162806|177894|177901",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Brujas: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 616,
+        "label": "witch"
+       },
+       {
+        "id": 40931,
+        "label": "witchcraft"
+       },
+       {
+        "id": 162806,
+        "label": "coven"
+       },
+       {
+        "id": 177894,
+        "label": "witch hunt"
+       },
+       {
+        "id": 177901,
+        "label": "evil witch"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "voteCountMin": 10
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_brujas_s",
+   "type": "series",
+   "name": "Brujas: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058,616"
+     },
+     "formState": {
+      "catalogName": "Brujas: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 616,
+        "label": "witch"
+       }
+      ],
+      "keywordJoinMode": "and"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_hombres_lobo_p",
+   "type": "movie",
+   "name": "Hombres lobo: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_keywords": "12564|180084",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Hombres lobo: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 12564,
+        "label": "werewolf"
+       },
+       {
+        "id": 180084,
+        "label": "werewolf child"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "voteCountMin": 10
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_hombres_lobo_s",
+   "type": "series",
+   "name": "Hombres lobo: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_genres": "10765|9648|18",
+      "with_keywords": "12564"
+     },
+     "formState": {
+      "catalogName": "Hombres lobo: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "includeGenres": [
+       {
+        "id": 10765,
+        "label": "Sci-Fi & Fantasy"
+       },
+       {
+        "id": 9648,
+        "label": "Mystery"
+       },
+       {
+        "id": 18,
+        "label": "Drama"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 12564,
+        "label": "werewolf"
+       }
+      ],
+      "keywordJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_criaturas_p",
+   "type": "movie",
+   "name": "Criaturas: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_keywords": "1299|13031|158126|11100|33696|223059",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Criaturas: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 1299,
+        "label": "monster"
+       },
+       {
+        "id": 13031,
+        "label": "creature"
+       },
+       {
+        "id": 158126,
+        "label": "creature feature"
+       },
+       {
+        "id": 11100,
+        "label": "giant monster"
+       },
+       {
+        "id": 33696,
+        "label": "sea monster"
+       },
+       {
+        "id": 223059,
+        "label": "animal horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "voteCountMin": 10
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_criaturas_s",
+   "type": "series",
+   "name": "Criaturas: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058,1299"
+     },
+     "formState": {
+      "catalogName": "Criaturas: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 1299,
+        "label": "monster"
+       }
+      ],
+      "keywordJoinMode": "and"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_psicologico_p",
+   "type": "movie",
+   "name": "Psicológico: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_keywords": "295907|157902|12565",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Psicológico: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 157902,
+        "label": "psychological"
+       },
+       {
+        "id": 12565,
+        "label": "psychological thriller"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "voteCountMin": 10
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_psicologico_s",
+   "type": "series",
+   "name": "Psicológico: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_genres": "10765|9648|18",
+      "with_keywords": "295907"
+     },
+     "formState": {
+      "catalogName": "Psicológico: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "includeGenres": [
+       {
+        "id": 10765,
+        "label": "Sci-Fi & Fantasy"
+       },
+       {
+        "id": 9648,
+        "label": "Mystery"
+       },
+       {
+        "id": 18,
+        "label": "Drama"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       }
+      ],
+      "keywordJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_found_footage_p",
+   "type": "movie",
+   "name": "Found footage: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_keywords": "163053",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Found footage: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 163053,
+        "label": "found footage"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "voteCountMin": 10
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_found_footage_s",
+   "type": "series",
+   "name": "Found footage: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_genres": "10765|9648|18",
+      "with_keywords": "163053"
+     },
+     "formState": {
+      "catalogName": "Found footage: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "includeGenres": [
+       {
+        "id": 10765,
+        "label": "Sci-Fi & Fantasy"
+       },
+       {
+        "id": 9648,
+        "label": "Mystery"
+       },
+       {
+        "id": 18,
+        "label": "Drama"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 163053,
+        "label": "found footage"
+       }
+      ],
+      "keywordJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_terror_folk_p",
+   "type": "movie",
+   "name": "Terror folk: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_keywords": "209568|11083|162745",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Terror folk: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 209568,
+        "label": "folk horror"
+       },
+       {
+        "id": 11083,
+        "label": "paganism"
+       },
+       {
+        "id": 162745,
+        "label": "ritual sacrifice"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "voteCountMin": 10
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_terror_folk_s",
+   "type": "series",
+   "name": "Terror folk: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_genres": "10765|9648|18",
+      "with_keywords": "209568"
+     },
+     "formState": {
+      "catalogName": "Terror folk: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "includeGenres": [
+       {
+        "id": 10765,
+        "label": "Sci-Fi & Fantasy"
+       },
+       {
+        "id": 9648,
+        "label": "Mystery"
+       },
+       {
+        "id": 18,
+        "label": "Drama"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 209568,
+        "label": "folk horror"
+       }
+      ],
+      "keywordJoinMode": "or"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_terror_espacial_p",
+   "type": "movie",
+   "name": "Terror espacial: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_keywords": "9951|9882|14909|191586|15250|4862",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Terror espacial: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "withKeywords": [
+       {
+        "id": 9951,
+        "label": "alien"
+       },
+       {
+        "id": 9882,
+        "label": "space"
+       },
+       {
+        "id": 14909,
+        "label": "alien invasion"
+       },
+       {
+        "id": 191586,
+        "label": "trapped in space"
+       },
+       {
+        "id": 15250,
+        "label": "alien infection"
+       },
+       {
+        "id": 4862,
+        "label": "alien life-form"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "voteCountMin": 10
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_terror_espacial_s",
+   "type": "series",
+   "name": "Terror espacial: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058,9951"
+     },
+     "formState": {
+      "catalogName": "Terror espacial: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 9951,
+        "label": "alien"
+       }
+      ],
+      "keywordJoinMode": "and"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_norteamerica_p",
+   "type": "movie",
+   "name": "Norteamérica: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_origin_country": "US|CA",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Norteamérica: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "originCountry": "US|CA",
+      "voteCountMin": 10
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_norteamerica_s",
+   "type": "series",
+   "name": "Norteamérica: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087",
+      "with_origin_country": "US|CA"
+     },
+     "formState": {
+      "catalogName": "Norteamérica: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "originCountry": "US|CA"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_latinoamerica_p",
+   "type": "movie",
+   "name": "Latinoamérica: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_origin_country": "MX|AR|BR|CL|CO|PE|UY|VE|EC|BO|PY|CR|PA|GT|CU|DO|PR|HN|NI|SV",
+      "vote_count.gte": 3
+     },
+     "formState": {
+      "catalogName": "Latinoamérica: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "originCountry": "MX|AR|BR|CL|CO|PE|UY|VE|EC|BO|PY|CR|PA|GT|CU|DO|PR|HN|NI|SV",
+      "voteCountMin": 3
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_latinoamerica_s",
+   "type": "series",
+   "name": "Latinoamérica: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087",
+      "with_origin_country": "MX|AR|BR|CL|CO|PE|UY|VE|EC|BO|PY|CR|PA|GT|CU|DO|PR|HN|NI|SV"
+     },
+     "formState": {
+      "catalogName": "Latinoamérica: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "originCountry": "MX|AR|BR|CL|CO|PE|UY|VE|EC|BO|PY|CR|PA|GT|CU|DO|PR|HN|NI|SV"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_europa_p",
+   "type": "movie",
+   "name": "Europa: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_origin_country": "GB|IE|ES|FR|IT|DE|PT|NL|BE|AT|CH|SE|NO|DK|FI|IS|PL|CZ|SK|HU|RO|BG|GR|RS|HR|SI|EE|LV|LT|UA|RU",
+      "vote_count.gte": 5
+     },
+     "formState": {
+      "catalogName": "Europa: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "originCountry": "GB|IE|ES|FR|IT|DE|PT|NL|BE|AT|CH|SE|NO|DK|FI|IS|PL|CZ|SK|HU|RO|BG|GR|RS|HR|SI|EE|LV|LT|UA|RU",
+      "voteCountMin": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_europa_s",
+   "type": "series",
+   "name": "Europa: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087",
+      "with_origin_country": "GB|IE|ES|FR|IT|DE|PT|NL|BE|AT|CH|SE|NO|DK|FI|IS|PL|CZ|SK|HU|RO|BG|GR|RS|HR|SI|EE|LV|LT|UA|RU"
+     },
+     "formState": {
+      "catalogName": "Europa: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "originCountry": "GB|IE|ES|FR|IT|DE|PT|NL|BE|AT|CH|SE|NO|DK|FI|IS|PL|CZ|SK|HU|RO|BG|GR|RS|HR|SI|EE|LV|LT|UA|RU"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_asia_p",
+   "type": "movie",
+   "name": "Asia: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_origin_country": "JP|KR|CN|HK|TW|TH|ID|IN|MY|PH|SG|VN|KH|LA|MM|KZ|IR|IL|TR|SA|AE",
+      "vote_count.gte": 5
+     },
+     "formState": {
+      "catalogName": "Asia: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "originCountry": "JP|KR|CN|HK|TW|TH|ID|IN|MY|PH|SG|VN|KH|LA|MM|KZ|IR|IL|TR|SA|AE",
+      "voteCountMin": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_asia_s",
+   "type": "series",
+   "name": "Asia: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087",
+      "with_origin_country": "JP|KR|CN|HK|TW|TH|ID|IN|MY|PH|SG|VN|KH|LA|MM|KZ|IR|IL|TR|SA|AE"
+     },
+     "formState": {
+      "catalogName": "Asia: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "originCountry": "JP|KR|CN|HK|TW|TH|ID|IN|MY|PH|SG|VN|KH|LA|MM|KZ|IR|IL|TR|SA|AE"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_africa_p",
+   "type": "movie",
+   "name": "África: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_origin_country": "ZA|NG|EG|MA|KE|GH|TN|DZ|SN|ET|UG|CM|CI|CD|RW|TZ|ZW"
+     },
+     "formState": {
+      "catalogName": "África: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "originCountry": "ZA|NG|EG|MA|KE|GH|TN|DZ|SN|ET|UG|CM|CI|CD|RW|TZ|ZW"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_africa_s",
+   "type": "series",
+   "name": "África: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087",
+      "with_origin_country": "ZA|NG|EG|MA|KE|GH|TN|DZ|SN|ET|UG|CM|CI|CD|RW|TZ|ZW"
+     },
+     "formState": {
+      "catalogName": "África: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "originCountry": "ZA|NG|EG|MA|KE|GH|TN|DZ|SN|ET|UG|CM|CI|CD|RW|TZ|ZW"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.terror_oceania_p",
+   "type": "movie",
+   "name": "Oceanía: películas",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "primary_release_date.desc",
+      "primary_release_date.lte": "__tmdb_date__:today:to",
+      "with_genres": "27",
+      "with_origin_country": "AU|NZ|PG|FJ"
+     },
+     "formState": {
+      "catalogName": "Oceanía: películas",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "primary_release_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "custom",
+      "includeGenres": [
+       {
+        "id": 27,
+        "label": "Horror"
+       }
+      ],
+      "genreJoinMode": "or",
+      "originCountry": "AU|NZ|PG|FJ"
+     }
+    }
+   }
+  },
+  {
+   "id": "tmdb.discover.series.terror_oceania_s",
+   "type": "series",
+   "name": "Oceanía: series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "first_air_date.desc",
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10762,10751",
+      "with_keywords": "315058|256183|295907|250593|8087",
+      "with_origin_country": "AU|NZ|PG|FJ"
+     },
+     "formState": {
+      "catalogName": "Oceanía: series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "first_air_date.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "seriesDatePreset": "custom",
+      "excludeGenres": [
+       {
+        "id": 10762,
+        "label": "Kids"
+       },
+       {
+        "id": 10751,
+        "label": "Family"
+       }
+      ],
+      "withKeywords": [
+       {
+        "id": 315058,
+        "label": "horror"
+       },
+       {
+        "id": 256183,
+        "label": "supernatural horror"
+       },
+       {
+        "id": 295907,
+        "label": "psychological horror"
+       },
+       {
+        "id": 250593,
+        "label": "horror anthology"
+       },
+       {
+        "id": 8087,
+        "label": "horror"
+       }
+      ],
+      "keywordJoinMode": "or",
+      "originCountry": "AU|NZ|PG|FJ"
+     }
+    }
+   }
+  }
+ ]
+}

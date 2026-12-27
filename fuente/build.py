@@ -361,6 +361,21 @@ def oceania(a, b, c, k):
     s += path("M0 560 "+" ".join(f"Q{x+25} {544 if i%2 else 576} {x+50} 560" for i, x in enumerate(range(0, 1000, 50)))+" V572 H0Z", "#bfeee9", 'opacity=".75"')
     return s+"".join(circ(R.randint(120, 880), R.randint(640, 1200), R.uniform(3, 9), "none", 'stroke="#8ff5e0" stroke-width="2" opacity=".5"') for _ in range(34))
 
+def streaming(dentro):
+    """Sala a oscuras con otra de las escenas en la pantalla."""
+    def f(a, b, c, k):
+        fn, _, a2, b2, c2 = P[dentro]
+        s = ell(500, 560, 620, 470, b2, 'filter="url(#b40)" opacity=".75"')+ell(500, 1010, 560, 150, c2, 'filter="url(#b40)" opacity=".25"')
+        s += f'<rect x="96" y="196" width="808" height="566" rx="20" fill="{k}"/><linearGradient id="in" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{a2}"/><stop offset=".72" stop-color="{b2}"/></linearGradient>'
+        s += f'<svg x="116" y="216" width="768" height="516" viewBox="0 {Y0.get(dentro, 330)} 1000 672" preserveAspectRatio="xMidYMid slice"><rect width="1000" height="1500" fill="url(#in)"/>{fn(a2, b2, c2, k)}</svg>'
+        s += rect(440, 762, 120, 46, k)+rect(250, 806, 500, 16, k)+rect(0, 860, W, 14, k)+rect(60, 874, 880, 120, "#0f0c10")
+        s += f'<rect x="150" y="1010" width="700" height="330" rx="70" fill="{k}"/><rect x="90" y="1070" width="120" height="300" rx="50" fill="{k}"/><rect x="790" y="1070" width="120" height="300" rx="50" fill="{k}"/>'
+        for x, z in ((410, 1), (585, .9)): s += ell(x, 960, 50*z, 62*z, k)+f'<rect x="{x-86*z}" y="{1000}" width="{172*z}" height="150" rx="60" fill="{k}"/>'
+        return s
+    return f
+Y0 = {"generos/criaturas": 460, "generos/casas-embrujadas": 300, "generos/terror-espacial": 270, "generos/hombres-lobo": 240, "generos/brujas": 520, "generos/zombis": 370, "generos/vampiros": 230, "generos/found-footage": 420}
+STREAM = [("shudder", "SHUDDER", "generos/criaturas"), ("netflix", "NETFLIX", "generos/casas-embrujadas"), ("prime-video", "PRIME|VIDEO", "generos/terror-espacial"), ("hbo-max", "HBO|MAX", "generos/hombres-lobo"),
+          ("hulu", "HULU", "generos/brujas"), ("peacock", "PEACOCK", "generos/zombis"), ("paramount", "PARAMOUNT+", "generos/vampiros"), ("apple-tv", "APPLE|TV", "generos/found-footage")]
 INK = "#0a0708"
 P = {  # carpeta/archivo: (escena, título, cielo arriba, cielo abajo, luz)
  "novedades/peliculas": (peliculas, "PELÍCULAS", "#1c0507", "#5c1015", "#ffe9c9"),
@@ -390,6 +405,7 @@ P = {  # carpeta/archivo: (escena, título, cielo arriba, cielo abajo, luz)
  "continentes/africa": (africa, "ÁFRICA", "#8c1f0c", "#f08a24", "#ffd860"),
  "continentes/oceania": (oceania, "OCEANÍA", "#0a2540", "#2f8fa8", "#ffe6b3"),
 }
+P.update({f"streaming/{n}": (streaming(d), t, "#0b090d", "#17131b", "#fff") for n, t, d in STREAM})
 from PIL import ImageFont
 FONT = subprocess.run(["fc-match", "-f", "%{file}", "Anton"], capture_output=True, text=True).stdout
 def title(t, ink):

@@ -1,0 +1,1006 @@
+[
+ {
+  "id": "terror.novedades",
+  "title": "Lo más nuevo",
+  "pinToTop": true,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "terror.novedades.peliculas",
+    "title": "Películas",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/novedades/peliculas.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_nuevas_p"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_nuevas_p"
+     }
+    ]
+   },
+   {
+    "id": "terror.novedades.series",
+    "title": "Series",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/novedades/series.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_nuevas_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_nuevas_s"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "terror.streaming",
+  "title": "Streaming",
+  "pinToTop": true,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "terror.streaming.shudder",
+    "title": "Shudder",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/shudder.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_shudder_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_shudder_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_shudder_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_shudder_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.streaming.netflix",
+    "title": "Netflix",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/netflix.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_netflix_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_netflix_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_netflix_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_netflix_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.streaming.prime-video",
+    "title": "Prime Video",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/prime-video.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_prime_video_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_prime_video_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_prime_video_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_prime_video_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.streaming.hbo-max",
+    "title": "HBO Max",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/hbo-max.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_hbo_max_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_hbo_max_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_hbo_max_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_hbo_max_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.streaming.hulu",
+    "title": "Hulu",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/hulu.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_hulu_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_hulu_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_hulu_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_hulu_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.streaming.peacock",
+    "title": "Peacock",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/peacock.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_peacock_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_peacock_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_peacock_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_peacock_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.streaming.paramount",
+    "title": "Paramount+",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/paramount.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_paramount_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_paramount_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_paramount_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_paramount_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.streaming.apple-tv",
+    "title": "Apple TV",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/streaming/apple-tv.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_apple_tv_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_apple_tv_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_apple_tv_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_apple_tv_s"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "terror.generos",
+  "title": "Subgéneros",
+  "pinToTop": true,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "terror.generos.slasher",
+    "title": "Slasher",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/generos/slasher.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_slasher_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_slasher_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_slasher_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_slasher_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.generos.sobrenatural",
+    "title": "Sobrenatural",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/generos/sobrenatural.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_sobrenatural_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_sobrenatural_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_sobrenatural_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_sobrenatural_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.generos.zombis",
+    "title": "Zombis",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/generos/zombis.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_zombis_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_zombis_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_zombis_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_zombis_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.generos.vampiros",
+    "title": "Vampiros",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/generos/vampiros.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_vampiros_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_vampiros_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_vampiros_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_vampiros_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.generos.casas-embrujadas",
+    "title": "Casas embrujadas",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/generos/casas-embrujadas.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_casas_embrujadas_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_casas_embrujadas_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_casas_embrujadas_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_casas_embrujadas_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.generos.posesion",
+    "title": "Posesión",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/generos/posesion.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_posesion_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_posesion_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_posesion_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_posesion_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.generos.brujas",
+    "title": "Brujas",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/generos/brujas.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_brujas_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_brujas_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_brujas_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_brujas_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.generos.hombres-lobo",
+    "title": "Hombres lobo",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/generos/hombres-lobo.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_hombres_lobo_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_hombres_lobo_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_hombres_lobo_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_hombres_lobo_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.generos.criaturas",
+    "title": "Criaturas",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/generos/criaturas.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_criaturas_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_criaturas_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_criaturas_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_criaturas_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.generos.psicologico",
+    "title": "Psicológico",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/generos/psicologico.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_psicologico_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_psicologico_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_psicologico_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_psicologico_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.generos.found-footage",
+    "title": "Found footage",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/generos/found-footage.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_found_footage_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_found_footage_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_found_footage_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_found_footage_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.generos.terror-folk",
+    "title": "Terror folk",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/generos/terror-folk.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_terror_folk_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_terror_folk_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_terror_folk_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_terror_folk_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.generos.terror-espacial",
+    "title": "Terror espacial",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/generos/terror-espacial.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_terror_espacial_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_terror_espacial_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_terror_espacial_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_terror_espacial_s"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "terror.continentes",
+  "title": "Por continente",
+  "pinToTop": true,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "terror.continentes.norteamerica",
+    "title": "Norteamérica",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/continentes/norteamerica.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_norteamerica_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_norteamerica_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_norteamerica_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_norteamerica_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.continentes.latinoamerica",
+    "title": "Latinoamérica",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/continentes/latinoamerica.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_latinoamerica_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_latinoamerica_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_latinoamerica_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_latinoamerica_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.continentes.europa",
+    "title": "Europa",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/continentes/europa.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_europa_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_europa_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_europa_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_europa_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.continentes.asia",
+    "title": "Asia",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/continentes/asia.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_asia_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_asia_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_asia_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_asia_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.continentes.africa",
+    "title": "África",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/continentes/africa.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_africa_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_africa_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_africa_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_africa_s"
+     }
+    ]
+   },
+   {
+    "id": "terror.continentes.oceania",
+    "title": "Oceanía",
+    "coverImageUrl": "https://raw.githubusercontent.com/auwboyz/nuvio-posster/main/continentes/oceania.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "POSTER",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_oceania_p"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_oceania_s"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.terror_oceania_p"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.terror_oceania_s"
+     }
+    ]
+   }
+  ]
+ }
+]
